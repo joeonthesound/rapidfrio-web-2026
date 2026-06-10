@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ============================================================
+     SEO META
+     ============================================================ -->
+<title>Aire Acondicionado en Panamá | Cotiza en 1 Minuto | RapidFrio</title>
+<meta name="description" content="Mantenimiento, instalación y reparación de aire acondicionado y limpieza de ductos en Panamá. Calcula tu rango de precio en 1 minuto y cotiza por WhatsApp. Distribuidor TRANE.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rapidfrio.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aire Acondicionado en Panamá | Cotiza en 1 Minuto | RapidFrio">
+<meta property="og:description" content="Calcula un rango aproximado para mantenimiento, instalación, reparación o limpieza de ductos y cotiza directo por WhatsApp.">
+<meta property="og:url" content="https://rapidfrio.com/">
+<meta property="og:locale" content="es_PA">
+<meta property="og:site_name" content="RapidFrio">
+
+<!-- ============================================================
+     SCHEMA JSON-LD: LocalBusiness (HVAC)
+     ============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HVACBusiness",
+  "name": "RapidFrio",
+  "description": "Empresa de climatización en Panamá. Mantenimiento, instalación y reparación de aire acondicionado y limpieza de ductos. Distribuidor autorizado TRANE.",
+  "url": "https://rapidfrio.com/",
+  "telephone": "+50766794218",
+  "areaServed": [
+    { "@type": "Place", "name": "Ciudad de Panamá" },
+    { "@type": "Place", "name": "Panamá Oeste" },
+    { "@type": "Country", "name": "Panamá" }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "PA",
+    "addressRegion": "Panamá"
+  },
+  "priceRange": "$$",
+  "knowsAbout": [
+    "Aire acondicionado en Panamá",
+    "Mantenimiento de aire acondicionado",
+    "Instalación de aire acondicionado",
+    "Reparación de aire acondicionado",
+    "Limpieza de ductos",
+    "Sistemas HVAC comerciales e industriales"
+  ]
+}
+</script>
+
+<!-- ============================================================
+     SCHEMA JSON-LD: FAQPage
+     ============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cuánto cuesta un mantenimiento de aire acondicionado en Panamá?",
+      "acceptedAnswer": { "@type": "Answer", "text": "El costo depende del tipo de equipo, su capacidad, la cantidad de unidades y el estado. Un mantenimiento preventivo residencial suele moverse en un rango accesible por equipo. La calculadora de esta página te entrega un rango aproximado en menos de un minuto." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿El precio de la calculadora es definitivo?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. La calculadora entrega un rango referencial para que tengas una idea clara antes de contactar. El precio final se confirma tras una inspección técnica que considera acceso, materiales, estado del equipo y ubicación." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Atienden clientes residenciales y comerciales?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí. RapidFrio atiende proyectos residenciales, comerciales e industriales en Panamá, desde un equipo split en casa hasta sistemas HVAC para empresas." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Pueden revisar equipos de diferentes marcas?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí. Damos servicio a equipos de distintas marcas. Como distribuidor autorizado TRANE, también contamos con respaldo y repuestos para esa línea." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuándo conviene limpiar los ductos?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Conviene cuando notas malos olores, polvo acumulado, bajo flujo de aire o como mantenimiento preventivo periódico. La limpieza de ductos mejora la calidad del aire y la eficiencia del sistema." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo solicitar la cotización por WhatsApp?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí. Al terminar la calculadora, un botón abre WhatsApp con tu solicitud ya redactada: servicio, datos y rango estimado. Solo la envías." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Atienden emergencias?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí. Puedes marcar tu solicitud como emergencia en la calculadora para priorizar la atención. Coordinamos disponibilidad por WhatsApp." }
+    }
+  ]
+}
+</script>
+
+<style>
+/* ============================================================
+   VARIABLES DE COLOR  (editables)
+   Azul oscuro · blanco · gris claro · acento naranja/rojo
+   ============================================================ */
+:root{
+  --azul:#0d2a4a;          /* azul oscuro principal */
+  --azul-900:#081d36;      /* azul más profundo */
+  --azul-700:#16467a;      /* azul medio */
+  --acento:#ff5722;        /* acento naranja/rojo RapidFrio */
+  --acento-700:#e64a19;
+  --gris:#f4f6f9;          /* gris claro de fondo */
+  --gris-borde:#e2e7ee;
+  --gris-texto:#5a6675;
+  --texto:#1c2733;
+  --blanco:#ffffff;
+  --ok:#1b7f5a;
+  --radio:14px;
+  --sombra:0 6px 24px rgba(13,42,74,.10);
+  --sombra-fuerte:0 12px 40px rgba(13,42,74,.18);
+  --maxw:1080px;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--font);
+  color:var(--texto);
+  background:var(--blanco);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+h1,h2,h3{line-height:1.2;color:var(--azul);font-weight:800}
+h2{font-size:1.7rem;margin-bottom:10px}
+.eyebrow{color:var(--acento);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;margin-bottom:8px}
+.lead{color:var(--gris-texto);font-size:1.05rem;max-width:680px}
+
+/* ---------- Botones ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  font-weight:700;font-size:1rem;border:none;border-radius:var(--radio);
+  padding:15px 26px;cursor:pointer;transition:transform .12s ease, box-shadow .12s ease, background .15s ease;
+  text-align:center;line-height:1.2;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--acento);color:#fff}
+.btn-primary:hover{background:var(--acento-700)}
+.btn-wa{background:#25d366;color:#0a2e1a}
+.btn-wa:hover{background:#1ebe5a}
+.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-block{width:100%}
+.btn-lg{padding:18px 28px;font-size:1.1rem}
+
+/* ---------- Placeholder de imagen ---------- */
+.ph{
+  background:repeating-linear-gradient(135deg,#eef2f7,#eef2f7 14px,#e7edf4 14px,#e7edf4 28px);
+  border:1px dashed #b9c5d4;border-radius:var(--radio);
+  color:#56708c;font-size:.85rem;font-weight:600;
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  padding:24px;min-height:180px;
+}
+
+/* ---------- Header ---------- */
+.topbar{
+  position:sticky;top:0;z-index:50;background:rgba(13,42,74,.96);
+  backdrop-filter:saturate(140%) blur(6px);color:#fff;
+}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;font-size:1.3rem;color:#fff;letter-spacing:-.02em}
+.logo span{color:var(--acento)}
+.topbar .btn{padding:9px 16px;font-size:.9rem}
+.topbar .nav-wa{display:none}
+@media(min-width:560px){.topbar .nav-wa{display:inline-flex}}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:linear-gradient(160deg,var(--azul) 0%,var(--azul-900) 100%);
+  color:#fff;padding:48px 0 56px;
+}
+.hero h1{color:#fff;font-size:2rem;letter-spacing:-.02em}
+.hero p.sub{color:#c8d6e8;font-size:1.1rem;margin:16px 0 26px;max-width:620px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.badges{display:flex;flex-wrap:wrap;gap:10px}
+.badge{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  color:#dce7f4;font-size:.82rem;font-weight:600;padding:8px 14px;border-radius:999px;
+}
+.badge b{color:var(--acento)}
+.hero-grid{display:grid;gap:26px}
+@media(min-width:860px){
+  .hero h1{font-size:2.6rem}
+  .hero-grid{grid-template-columns:1.1fr .9fr;align-items:center}
+}
+
+/* ---------- Confianza ---------- */
+.trust{background:var(--gris)}
+.trust-grid{display:grid;gap:18px;margin-top:24px}
+@media(min-width:760px){.trust-grid{grid-template-columns:repeat(3,1fr)}}
+.trust-card{background:#fff;border:1px solid var(--gris-borde);border-radius:var(--radio);padding:22px;box-shadow:var(--sombra)}
+.trust-card h3{font-size:1.05rem;margin-bottom:6px}
+.trust-card p{color:var(--gris-texto);font-size:.95rem}
+
+/* ---------- Calculadora ---------- */
+.calc{background:linear-gradient(180deg,#fff 0%,var(--gris) 100%)}
+.calc-card{
+  background:#fff;border:1px solid var(--gris-borde);border-radius:18px;
+  box-shadow:var(--sombra-fuerte);padding:24px;margin-top:26px;
+}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:700;font-size:.92rem;margin-bottom:7px;color:var(--azul)}
+.field .hint{font-weight:500;color:var(--gris-texto);font-size:.82rem}
+.field select,.field input{
+  width:100%;padding:13px 14px;border:1.5px solid var(--gris-borde);border-radius:11px;
+  font-size:1rem;font-family:inherit;color:var(--texto);background:#fff;transition:border-color .15s;
+}
+.field select:focus,.field input:focus{outline:none;border-color:var(--azul-700);box-shadow:0 0 0 3px rgba(22,70,122,.12)}
+.field input.err,.field select.err{border-color:var(--acento)}
+.err-msg{color:var(--acento-700);font-size:.82rem;font-weight:600;margin-top:5px;display:none}
+.err-msg.show{display:block}
+.grid-2{display:grid;gap:18px}
+@media(min-width:620px){.grid-2{grid-template-columns:1fr 1fr}}
+.step-title{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--acento);margin:6px 0 14px}
+.divider{height:1px;background:var(--gris-borde);margin:22px 0}
+.svc-fields{display:none}
+.svc-fields.active{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* Selector de servicio tipo tarjetas */
+.svc-pick{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+@media(min-width:620px){.svc-pick{grid-template-columns:repeat(5,1fr)}}
+.svc-opt{
+  border:1.5px solid var(--gris-borde);border-radius:12px;padding:14px 10px;text-align:center;
+  cursor:pointer;font-weight:700;font-size:.86rem;color:var(--azul);background:#fff;transition:all .15s;
+}
+.svc-opt .ico{font-size:1.5rem;display:block;margin-bottom:6px}
+.svc-opt:hover{border-color:var(--azul-700)}
+.svc-opt.sel{border-color:var(--acento);background:#fff5f1;box-shadow:0 0 0 3px rgba(255,87,34,.12)}
+
+/* Resultado */
+.result{display:none;margin-top:24px;border-radius:16px;overflow:hidden;border:1px solid var(--gris-borde)}
+.result.show{display:block;animation:fade .3s ease}
+.result-head{background:var(--azul);color:#fff;padding:22px 22px 18px}
+.result-head .rango{font-size:2rem;font-weight:800;color:#fff;margin-top:4px}
+.result-head .rango small{font-size:.95rem;font-weight:600;color:var(--acento)}
+.result-body{background:#fff;padding:22px}
+.summary{list-style:none;margin:0 0 14px}
+.summary li{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px dashed var(--gris-borde);font-size:.93rem}
+.summary li:last-child{border-bottom:none}
+.summary li span:first-child{color:var(--gris-texto)}
+.summary li span:last-child{font-weight:700;color:var(--azul);text-align:right}
+.disclaimer{background:var(--gris);border-left:3px solid var(--acento);padding:12px 14px;border-radius:8px;font-size:.85rem;color:var(--gris-texto);margin-bottom:18px}
+
+/* ---------- Educativa ---------- */
+.edu-grid{display:grid;gap:18px;margin-top:24px}
+@media(min-width:760px){.edu-grid{grid-template-columns:1fr 1fr}}
+.edu-card{background:#fff;border:1px solid var(--gris-borde);border-radius:var(--radio);padding:24px;box-shadow:var(--sombra)}
+.edu-card h3{font-size:1.12rem;margin-bottom:8px}
+.edu-card p{color:var(--gris-texto);font-size:.95rem}
+
+/* ---------- Servicios ---------- */
+.services{background:var(--gris)}
+.svc-grid{display:grid;gap:18px;margin-top:24px}
+@media(min-width:680px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+.svc-card{background:#fff;border:1px solid var(--gris-borde);border-radius:var(--radio);overflow:hidden;box-shadow:var(--sombra);display:flex;flex-direction:column}
+.svc-card .ph{min-height:140px;border:none;border-radius:0}
+.svc-card .svc-body{padding:20px;display:flex;flex-direction:column;flex:1}
+.svc-card h3{font-size:1.1rem;margin-bottom:8px}
+.svc-card p{color:var(--gris-texto);font-size:.92rem;flex:1;margin-bottom:14px}
+
+/* ---------- FAQ ---------- */
+.faq-list{margin-top:24px;border-top:1px solid var(--gris-borde)}
+.faq-item{border-bottom:1px solid var(--gris-borde)}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;cursor:pointer;
+  padding:18px 40px 18px 0;font-size:1.02rem;font-weight:700;color:var(--azul);position:relative;font-family:inherit;
+}
+.faq-q::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--acento);font-weight:700}
+.faq-q[aria-expanded="true"]::after{content:"–"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .25s ease;color:var(--gris-texto);font-size:.96rem}
+.faq-a p{padding:0 0 18px}
+
+/* ---------- CTA final ---------- */
+.cta-final{background:linear-gradient(160deg,var(--azul) 0%,var(--azul-900) 100%);color:#fff;text-align:center}
+.cta-final h2{color:#fff;font-size:1.8rem;max-width:640px;margin:0 auto 10px}
+.cta-final p{color:#c8d6e8;max-width:560px;margin:0 auto 24px}
+
+/* ---------- Footer ---------- */
+footer{background:var(--azul-900);color:#9fb3cc;padding:34px 0;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+footer .logo{font-size:1.1rem}
+footer a{color:#cfe0f2;font-weight:600}
+
+/* ---------- Botón flotante WhatsApp ---------- */
+.fab{
+  position:fixed;right:16px;bottom:16px;z-index:60;background:#25d366;color:#0a2e1a;
+  border-radius:999px;padding:14px 18px;font-weight:800;box-shadow:var(--sombra-fuerte);
+  display:inline-flex;align-items:center;gap:8px;font-size:.95rem;
+}
+.fab:hover{background:#1ebe5a}
+
+/* Accesibilidad: foco visible */
+:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     HEADER
+     ============================================================ -->
+<header class="topbar">
+  <div class="wrap">
+    <a href="#top" class="logo">Rapid<span>Frio</span></a>
+    <a class="btn btn-wa nav-wa" href="https://wa.me/50766794218" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</header>
+
+<!-- ============================================================
+     1. HERO
+     ============================================================ -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Climatización en Panamá</p>
+      <h1>Cotiza tu servicio de aire acondicionado en Panamá en menos de 1 minuto</h1>
+      <p class="sub">Calcula un rango aproximado para mantenimiento, instalación, reparación o limpieza de ductos y envía tu solicitud directa por WhatsApp.</p>
+      <div class="hero-cta">
+        <a href="#calculadora" class="btn btn-primary btn-lg">Calcular mi servicio</a>
+        <a href="https://wa.me/50766794218" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Hablar por WhatsApp</a>
+      </div>
+      <div class="badges">
+        <span class="badge"><b>50+ años</b> de experiencia</span>
+        <span class="badge">Residencial · Comercial · Industrial</span>
+        <span class="badge">Distribuidor autorizado <b>TRANE</b></span>
+      </div>
+    </div>
+    <div class="ph" aria-hidden="true">[Placeholder imagen: técnico HVAC revisando aire acondicionado split]</div>
+  </div>
+</section>
+
+<!-- ============================================================
+     2. CONFIANZA
+     ============================================================ -->
+<section class="trust">
+  <div class="wrap">
+    <p class="eyebrow">Por qué RapidFrio</p>
+    <h2>Especialistas en aire acondicionado en Panamá</h2>
+    <p class="lead">RapidFrio es una empresa de climatización con cobertura residencial, comercial e industrial. Ofrecemos mantenimiento de aire acondicionado, instalación de aire acondicionado, reparación de aire acondicionado y limpieza de ductos, con el respaldo de un distribuidor autorizado TRANE.</p>
+    <div class="trust-grid">
+      <div class="trust-card">
+        <h3>Experiencia comprobada</h3>
+        <p>Más de 50 años atendiendo proyectos de climatización en Panamá, desde un split residencial hasta sistemas HVAC comerciales e industriales.</p>
+      </div>
+      <div class="trust-card">
+        <h3>Servicio integral</h3>
+        <p>Mantenimiento, instalación, reparación técnica y limpieza o rediseño de ductos. Un solo equipo para todo el ciclo de vida de tu sistema.</p>
+      </div>
+      <div class="trust-card">
+        <h3>Respaldo TRANE</h3>
+        <p>Como distribuidor autorizado, contamos con equipos, repuestos y soporte técnico de una marca líder en sistemas HVAC.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     3. CALCULADORA
+     ============================================================ -->
+<section class="calc" id="calculadora">
+  <div class="wrap">
+    <p class="eyebrow">Cotización en 1 minuto</p>
+    <h2>Calcula un rango aproximado para tu servicio</h2>
+    <p class="lead">Selecciona el servicio, completa unos pocos datos y obtén un rango referencial. Luego lo envías a RapidFrio por WhatsApp para validar disponibilidad.</p>
+
+    <div class="calc-card">
+      <!-- Paso 1: servicio -->
+      <p class="step-title">Paso 1 · ¿Qué servicio necesitas?</p>
+      <div class="svc-pick" id="svcPick" role="radiogroup" aria-label="Servicio">
+        <div class="svc-opt" role="radio" tabindex="0" data-svc="mantenimiento"><span class="ico">🛠️</span>Mantenimiento</div>
+        <div class="svc-opt" role="radio" tabindex="0" data-svc="reparacion"><span class="ico">🔧</span>Reparación</div>
+        <div class="svc-opt" role="radio" tabindex="0" data-svc="instalacion"><span class="ico">❄️</span>Instalación</div>
+        <div class="svc-opt" role="radio" tabindex="0" data-svc="ductos"><span class="ico">💨</span>Ductos</div>
+        <div class="svc-opt" role="radio" tabindex="0" data-svc="contrato"><span class="ico">📋</span>Contrato</div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- Paso 2: campos específicos del servicio -->
+      <div id="step2" style="display:none">
+        <p class="step-title">Paso 2 · Detalles del servicio</p>
+
+        <!-- MANTENIMIENTO -->
+        <div class="svc-fields" data-fields="mantenimiento">
+          <div class="grid-2">
+            <div class="field"><label for="m_cant">Cantidad de equipos</label><input type="number" id="m_cant" min="1" value="1"></div>
+            <div class="field"><label for="m_tipo">Tipo de equipo</label>
+              <select id="m_tipo"><option>Split</option><option>Inverter</option><option>Cassette</option><option>Central</option><option>VRF</option></select></div>
+          </div>
+          <div class="grid-2">
+            <div class="field"><label for="m_cap">Capacidad aproximada</label>
+              <select id="m_cap"><option value="baja">9k–12k BTU</option><option value="media">18k–24k BTU</option><option value="alta">36k+ BTU</option></select></div>
+            <div class="field"><label for="m_estado">Estado del equipo</label>
+              <select id="m_estado"><option>Funcionando bien</option><option>Bajo rendimiento</option><option>Fuga / goteo</option><option>Mucho ruido</option></select></div>
+          </div>
+          <div class="field"><label for="m_frec">Frecuencia</label>
+            <select id="m_frec"><option>Servicio puntual</option><option>Mensual</option><option>Trimestral</option><option>Anual</option></select></div>
+        </div>
+
+        <!-- REPARACIÓN -->
+        <div class="svc-fields" data-fields="reparacion">
+          <div class="field"><label for="r_prob">Tipo de problema</label>
+            <select id="r_prob"><option>No enfría</option><option>Gotea agua</option><option>Hace ruido</option><option>No enciende</option><option>Error en pantalla</option><option>Fuga de gas</option><option>Otro</option></select></div>
+          <div class="grid-2">
+            <div class="field"><label for="r_cant">Equipos afectados</label><input type="number" id="r_cant" min="1" value="1"></div>
+            <div class="field"><label for="r_tipo">Tipo de equipo</label>
+              <select id="r_tipo"><option>Split</option><option>Inverter</option><option>Cassette</option><option>Central</option><option>VRF</option></select></div>
+          </div>
+        </div>
+
+        <!-- INSTALACIÓN -->
+        <div class="svc-fields" data-fields="instalacion">
+          <div class="grid-2">
+            <div class="field"><label for="i_tipo">Tipo de equipo</label>
+              <select id="i_tipo"><option>Split</option><option>Inverter</option><option>Cassette</option><option>Ducto</option><option>Central</option><option>VRF</option></select></div>
+            <div class="field"><label for="i_cap">Capacidad aproximada</label>
+              <select id="i_cap"><option value="baja">9k–12k BTU</option><option value="media">18k–24k BTU</option><option value="alta">36k+ BTU</option></select></div>
+          </div>
+          <div class="grid-2">
+            <div class="field"><label for="i_comprado">¿Ya tiene el equipo comprado?</label>
+              <select id="i_comprado"><option>Sí</option><option>No</option></select></div>
+            <div class="field"><label for="i_mat">¿Requiere materiales adicionales?</label>
+              <select id="i_mat"><option>No sé</option><option>Sí</option><option>No</option></select></div>
+          </div>
+          <div class="grid-2">
+            <div class="field"><label for="i_dist">Distancia evaporadora–condensadora</label>
+              <select id="i_dist"><option value="corta">Corta</option><option value="media">Media</option><option value="larga">Larga</option><option value="nose">No sé</option></select></div>
+            <div class="field"><label for="i_acceso">¿Altura o acceso difícil?</label>
+              <select id="i_acceso"><option>No</option><option>Sí</option></select></div>
+          </div>
+        </div>
+
+        <!-- DUCTOS -->
+        <div class="svc-fields" data-fields="ductos">
+          <div class="grid-2">
+            <div class="field"><label for="d_espacio">Tipo de espacio</label>
+              <select id="d_espacio"><option>Oficina</option><option>Restaurante</option><option>Local comercial</option><option>Residencia</option><option>Industria</option></select></div>
+            <div class="field"><label for="d_area">Tamaño del área</label>
+              <select id="d_area"><option value="peq">Pequeña</option><option value="med">Mediana</option><option value="gra">Grande</option></select></div>
+          </div>
+          <div class="grid-2">
+            <div class="field"><label for="d_trabajo">Trabajo requerido</label>
+              <select id="d_trabajo"><option>Limpieza</option><option>Desinfección</option><option>Rediseño</option><option>Inspección</option></select></div>
+            <div class="field"><label for="d_prob">Problema principal</label>
+              <select id="d_prob"><option>Malos olores</option><option>Polvo</option><option>Bajo flujo de aire</option><option>Mantenimiento preventivo</option></select></div>
+          </div>
+        </div>
+
+        <!-- CONTRATO -->
+        <div class="svc-fields" data-fields="contrato">
+          <div class="grid-2">
+            <div class="field"><label for="c_cant">Cantidad de equipos</label><input type="number" id="c_cant" min="1" value="1"></div>
+            <div class="field"><label for="c_frec">Frecuencia deseada</label>
+              <select id="c_frec"><option>Mensual</option><option>Trimestral</option><option>Semestral</option><option>Anual</option></select></div>
+          </div>
+          <div class="grid-2">
+            <div class="field"><label for="c_horario">Horario preferido</label>
+              <select id="c_horario"><option>Horario laboral</option><option>Fuera de horario</option><option>Fines de semana</option><option>Flexible</option></select></div>
+            <div class="field"><label for="c_emerg">¿Incluir emergencias?</label>
+              <select id="c_emerg"><option>Sí</option><option>No</option></select></div>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- Paso 3: variables generales + contacto -->
+        <p class="step-title">Paso 3 · Datos generales</p>
+        <div class="grid-2">
+          <div class="field"><label for="g_cliente">Tipo de cliente</label>
+            <select id="g_cliente"><option value="residencial">Residencial</option><option value="comercial">Comercial</option><option value="industrial">Industrial</option></select></div>
+          <div class="field"><label for="g_ubic">Ubicación</label>
+            <select id="g_ubic"><option>Ciudad de Panamá</option><option>Panamá Oeste</option><option>Otro sector</option></select></div>
+        </div>
+        <div class="field"><label for="g_urg">Urgencia</label>
+          <select id="g_urg"><option value="normal">Normal</option><option value="semana">Esta semana</option><option value="emergencia">Emergencia</option></select></div>
+
+        <div class="grid-2">
+          <div class="field">
+            <label for="g_nombre">Nombre <span class="hint">(obligatorio)</span></label>
+            <input type="text" id="g_nombre" autocomplete="name" placeholder="Tu nombre">
+            <div class="err-msg" id="err_nombre">Ingresa tu nombre.</div>
+          </div>
+          <div class="field">
+            <label for="g_tel">Teléfono <span class="hint">(obligatorio)</span></label>
+            <input type="tel" id="g_tel" autocomplete="tel" placeholder="6XXX-XXXX" inputmode="tel">
+            <div class="err-msg" id="err_tel">Ingresa un teléfono válido.</div>
+          </div>
+        </div>
+        <div class="field"><label for="g_correo">Correo <span class="hint">(opcional)</span></label>
+          <input type="email" id="g_correo" autocomplete="email" placeholder="tucorreo@ejemplo.com"></div>
+
+        <button class="btn btn-primary btn-block btn-lg" id="btnCalc">Calcular mi servicio</button>
+      </div>
+
+      <!-- Paso 4: resultado -->
+      <div class="result" id="result" aria-live="polite">
+        <div class="result-head">
+          <div>Rango estimado para tu servicio</div>
+          <div class="rango" id="rangoTxt">$0 – $0 <small>USD</small></div>
+        </div>
+        <div class="result-body">
+          <ul class="summary" id="summary"></ul>
+          <div class="disclaimer">Este monto es una referencia. El precio final puede variar según inspección técnica, acceso, materiales, estado del equipo y ubicación.</div>
+          <button class="btn btn-wa btn-block btn-lg" id="btnWa">Enviar mi cotización por WhatsApp</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     4. EDUCATIVA SEO
+     ============================================================ -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Guía rápida HVAC</p>
+    <h2>Lo que conviene saber antes de cotizar</h2>
+    <div class="edu-grid">
+      <div class="edu-card">
+        <h3>¿Cuándo hacer mantenimiento de aire acondicionado?</h3>
+        <p>En el clima de Panamá, lo ideal es un mantenimiento de aire acondicionado al menos cada 3 a 6 meses para uso intensivo. Limpiar filtros, revisar gas y drenajes evita fallas, reduce el consumo eléctrico y alarga la vida del equipo. Si notas menor enfriamiento o mayor consumo, ya es momento de revisarlo.</p>
+      </div>
+      <div class="edu-card">
+        <h3>Señales de que un aire necesita reparación</h3>
+        <p>No enfría como antes, gotea agua, hace ruidos extraños, despide malos olores, enciende y se apaga solo o marca un error en pantalla. Cualquiera de estas señales indica que conviene una reparación de aire acondicionado antes de que el daño escale y el costo aumente.</p>
+      </div>
+      <div class="edu-card">
+        <h3>¿Qué influye en el costo de instalación?</h3>
+        <p>El precio de una instalación de aire acondicionado depende del tipo y capacidad del equipo (split, inverter, cassette, central o VRF), la distancia entre evaporadora y condensadora, los materiales requeridos y la dificultad de acceso o altura. Una evaluación técnica define el alcance real.</p>
+      </div>
+      <div class="edu-card">
+        <h3>Por qué limpiar ductos mejora la calidad del aire</h3>
+        <p>Los ductos acumulan polvo, humedad y microorganismos que circulan por todo el ambiente. La limpieza de ductos reduce malos olores, mejora el flujo de aire y la eficiencia del sistema, y es especialmente importante en oficinas, restaurantes e industrias.</p>
+      </div>
+      <div class="edu-card">
+        <h3>Ventajas de contratar una empresa HVAC en Panamá</h3>
+        <p>Trabajar con una empresa especializada en sistemas HVAC comerciales e industriales asegura diagnósticos correctos, repuestos adecuados y trabajo con garantía. El respaldo de un distribuidor autorizado TRANE suma soporte técnico y disponibilidad de equipos.</p>
+      </div>
+      <div class="edu-card">
+        <h3>Mantenimiento preventivo vs. correctivo</h3>
+        <p>El preventivo programa revisiones para evitar fallas; el correctivo repara cuando algo ya falló. Un contrato de mantenimiento preventivo suele ser más económico a largo plazo que las reparaciones de emergencia, y mantiene tus equipos siempre operativos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     5. SERVICIOS
+     ============================================================ -->
+<section class="services">
+  <div class="wrap">
+    <p class="eyebrow">Nuestros servicios</p>
+    <h2>Soluciones de climatización para cada necesidad</h2>
+    <div class="svc-grid">
+      <article class="svc-card">
+        <div class="ph" aria-hidden="true">[Placeholder imagen: técnico realizando mantenimiento preventivo de split]</div>
+        <div class="svc-body"><h3>Mantenimiento preventivo y correctivo</h3><p>Limpieza, revisión de gas, drenajes y componentes para mantener tu equipo eficiente y prolongar su vida útil.</p><a href="#calculadora" class="btn btn-primary">Cotizar</a></div>
+      </article>
+      <article class="svc-card">
+        <div class="ph" aria-hidden="true">[Placeholder imagen: instalación de equipo split inverter]</div>
+        <div class="svc-body"><h3>Instalación de equipos</h3><p>Split, inverter, cassette, VRF y sistemas centrales, instalados por técnicos certificados con respaldo TRANE.</p><a href="#calculadora" class="btn btn-primary">Cotizar</a></div>
+      </article>
+      <article class="svc-card">
+        <div class="ph" aria-hidden="true">[Placeholder imagen: diagnóstico técnico de aire acondicionado]</div>
+        <div class="svc-body"><h3>Reparación técnica</h3><p>Diagnóstico y solución de fallas: no enfría, fugas, ruidos, errores en pantalla y más, con atención de emergencia.</p><a href="#calculadora" class="btn btn-primary">Cotizar</a></div>
+      </article>
+      <article class="svc-card">
+        <div class="ph" aria-hidden="true">[Placeholder imagen: sistema de ductos comercial]</div>
+        <div class="svc-body"><h3>Limpieza y rediseño de ductos</h3><p>Limpieza, desinfección, inspección y rediseño de ductos para mejorar la calidad del aire y el flujo del sistema.</p><a href="#calculadora" class="btn btn-primary">Cotizar</a></div>
+      </article>
+      <article class="svc-card">
+        <div class="ph" aria-hidden="true">[Placeholder imagen: equipo industrial de climatización]</div>
+        <div class="svc-body"><h3>Contratos para empresas</h3><p>Planes de mantenimiento programado para comercios e industrias, con horarios a medida y emergencias incluidas.</p><a href="#calculadora" class="btn btn-primary">Cotizar</a></div>
+      </article>
+      <article class="svc-card">
+        <div class="ph" aria-hidden="true">[Placeholder imagen: asesoría técnica HVAC en sitio]</div>
+        <div class="svc-body"><h3>Asesoría y evaluación técnica</h3><p>Evaluamos tu espacio y necesidad para recomendar el sistema HVAC adecuado, residencial, comercial o industrial.</p><a href="#calculadora" class="btn btn-primary">Cotizar</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     6. FAQ
+     ============================================================ -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Preguntas frecuentes</p>
+    <h2>Resolvemos tus dudas</h2>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿Cuánto cuesta un mantenimiento de aire acondicionado en Panamá?</button>
+        <div class="faq-a"><p>Depende del tipo de equipo, su capacidad, la cantidad de unidades y el estado. Un mantenimiento preventivo residencial se mueve en un rango accesible por equipo. Usa la calculadora de esta página para obtener un rango aproximado en menos de un minuto.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿El precio de la calculadora es definitivo?</button>
+        <div class="faq-a"><p>No. Es un rango referencial para que tengas una idea clara antes de contactar. El precio final se confirma tras una inspección técnica que considera acceso, materiales, estado del equipo y ubicación.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿Atienden clientes residenciales y comerciales?</button>
+        <div class="faq-a"><p>Sí. Atendemos proyectos residenciales, comerciales e industriales en Panamá, desde un equipo split en casa hasta sistemas HVAC para empresas.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿Pueden revisar equipos de diferentes marcas?</button>
+        <div class="faq-a"><p>Sí. Damos servicio a equipos de distintas marcas. Como distribuidor autorizado TRANE, también contamos con respaldo y repuestos para esa línea.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿Cuándo conviene limpiar los ductos?</button>
+        <div class="faq-a"><p>Cuando notas malos olores, polvo acumulado, bajo flujo de aire, o como mantenimiento preventivo periódico. La limpieza mejora la calidad del aire y la eficiencia del sistema.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿Puedo solicitar la cotización por WhatsApp?</button>
+        <div class="faq-a"><p>Sí. Al terminar la calculadora, un botón abre WhatsApp con tu solicitud ya redactada: servicio, datos y rango estimado. Solo la envías.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿Atienden emergencias?</button>
+        <div class="faq-a"><p>Sí. Puedes marcar tu solicitud como emergencia en la calculadora para priorizar la atención. Coordinamos disponibilidad por WhatsApp.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     7. CTA FINAL
+     ============================================================ -->
+<section class="cta-final">
+  <div class="wrap">
+    <h2>Calcula tu servicio y agenda una evaluación técnica</h2>
+    <p>Obtén tu rango estimado en un minuto y coordina con nuestro equipo por WhatsApp. Sin compromiso.</p>
+    <a href="https://wa.me/50766794218" target="_blank" rel="noopener" class="btn btn-wa btn-lg">Cotizar por WhatsApp</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="logo">Rapid<span style="color:var(--acento)">Frio</span></div>
+      <p style="margin-top:6px">Climatización en Panamá · Distribuidor autorizado TRANE</p>
+    </div>
+    <div>
+      WhatsApp: <a href="https://wa.me/50766794218" target="_blank" rel="noopener">+507 6679-4218</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Botón flotante WhatsApp -->
+<a class="fab" href="https://wa.me/50766794218" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">💬 WhatsApp</a>
+
+<script>
+/* ================================================================
+   CONFIGURACIÓN DE PRECIOS — EDITABLE POR EL PROPIETARIO
+   ----------------------------------------------------------------
+   Todos los valores están en DÓLARES (USD) y son RANGOS REFERENCIALES.
+   Para ajustar precios, edite únicamente los números de este bloque.
+   La calculadora toma un precio base y lo multiplica según las
+   variables elegidas. El resultado se muestra como un rango
+   (base*factor*0.85  a  base*factor*1.20 aprox.) para no dar un
+   precio exacto.
+   ================================================================ */
+const PRECIOS = {
+
+  // --- MANTENIMIENTO: precio base POR EQUIPO ---
+  mantenimiento: {
+    base: 45,                       // precio base por equipo
+    capacidad: { baja:1.0, media:1.3, alta:1.7 },   // según BTU
+    tipo:      { Split:1.0, Inverter:1.15, Cassette:1.3, Central:1.6, VRF:1.9 },
+    estado:    { "Funcionando bien":1.0, "Bajo rendimiento":1.2, "Fuga / goteo":1.5, "Mucho ruido":1.3 },
+    frecuencia:{ "Servicio puntual":1.0, "Mensual":0.85, "Trimestral":0.9, "Anual":0.95 } // descuento por recurrencia
+  },
+
+  // --- REPARACIÓN: precio base POR EQUIPO afectado ---
+  reparacion: {
+    base: 70,
+    problema: {
+      "No enfría":1.4, "Gotea agua":1.0, "Hace ruido":1.1, "No enciende":1.3,
+      "Error en pantalla":1.3, "Fuga de gas":1.8, "Otro":1.2
+    },
+    tipo: { Split:1.0, Inverter:1.2, Cassette:1.4, Central:1.7, VRF:2.0 }
+  },
+
+  // --- INSTALACIÓN: precio base POR EQUIPO ---
+  instalacion: {
+    base: 180,
+    tipo:      { Split:1.0, Inverter:1.2, Cassette:1.6, Ducto:2.2, Central:2.8, VRF:3.5 },
+    capacidad: { baja:1.0, media:1.4, alta:1.9 },
+    materiales:{ "No":1.0, "No sé":1.15, "Sí":1.3 },      // materiales adicionales
+    distancia: { corta:1.0, media:1.2, larga:1.45, nose:1.2 },
+    acceso:    { "No":1.0, "Sí":1.25 }                    // altura / acceso difícil
+  },
+
+  // --- DUCTOS: precio base POR TRABAJO ---
+  ductos: {
+    base: 150,
+    area:    { peq:1.0, med:1.8, gra:3.0 },
+    trabajo: { "Limpieza":1.0, "Desinfección":1.25, "Inspección":0.7, "Rediseño":2.5 }
+  },
+
+  // --- CONTRATO: precio base mensual POR EQUIPO ---
+  contrato: {
+    base: 30,                       // por equipo / por visita
+    frecuencia: { "Mensual":1.0, "Trimestral":0.95, "Semestral":0.9, "Anual":0.85 },
+    emergencia: { "No":1.0, "Sí":1.3 }
+  },
+
+  // --- FACTORES GENERALES (aplican a todos los servicios) ---
+  generales: {
+    cliente: { residencial:1.0, comercial:1.25, industrial:1.6 },
+    urgencia:{ normal:1.0, semana:1.1, emergencia:1.4 }
+  },
+
+  // Amplitud del rango mostrado (±)
+  rangoMin: 0.85,   // límite inferior = total * 0.85
+  rangoMax: 1.20    // límite superior = total * 1.20
+};
+
+/* ================================================================
+   LÓGICA DE LA CALCULADORA  (no requiere edición para cambiar precios)
+   ================================================================ */
+const WA_NUMERO = "50766794218"; // número de WhatsApp (sin +, sin espacios)
+
+let servicioSel = null;
+let ultimoResultado = null; // guarda datos para el mensaje de WhatsApp
+
+const $ = (id) => document.getElementById(id);
+const val = (id) => { const el = $(id); return el ? el.value : ""; };
+
+/* --- Selección de servicio (tarjetas) --- */
+document.querySelectorAll(".svc-opt").forEach(opt => {
+  const elegir = () => {
+    document.querySelectorAll(".svc-opt").forEach(o => { o.classList.remove("sel"); o.setAttribute("aria-checked","false"); });
+    opt.classList.add("sel"); opt.setAttribute("aria-checked","true");
+    servicioSel = opt.dataset.svc;
+    // mostrar campos del servicio
+    document.querySelectorAll(".svc-fields").forEach(f => f.classList.remove("active"));
+    document.querySelector('.svc-fields[data-fields="'+servicioSel+'"]').classList.add("active");
+    $("step2").style.display = "block";
+    $("result").classList.remove("show");
+  };
+  opt.addEventListener("click", elegir);
+  opt.addEventListener("keydown", e => { if(e.key==="Enter"||e.key===" "){ e.preventDefault(); elegir(); }});
+});
+
+/* --- Etiquetas legibles de cada servicio --- */
+const NOMBRE_SVC = {
+  mantenimiento:"Mantenimiento preventivo",
+  reparacion:"Reparación / diagnóstico",
+  instalacion:"Instalación de aire acondicionado",
+  ductos:"Limpieza o desinfección de ductos",
+  contrato:"Contrato de mantenimiento"
+};
+
+/* --- Cálculo del rango según el servicio seleccionado --- */
+function calcular(){
+  const g = PRECIOS.generales;
+  const cliente = val("g_cliente");
+  const urgencia = val("g_urg");
+  let total = 0;
+  let detalle = []; // [etiqueta, valor] para el resumen
+
+  if(servicioSel === "mantenimiento"){
+    const p = PRECIOS.mantenimiento;
+    const cant = Math.max(1, parseInt(val("m_cant"))||1);
+    const tipo = val("m_tipo"), cap = val("m_cap"), estado = val("m_estado"), frec = val("m_frec");
+    total = p.base * cant * p.capacidad[cap] * p.tipo[tipo] * p.estado[estado] * p.frecuencia[frec];
+    detalle = [["Equipos", cant],["Tipo", tipo],["Capacidad", $("m_cap").selectedOptions[0].text],
+               ["Estado", estado],["Frecuencia", frec]];
+
+  } else if(servicioSel === "reparacion"){
+    const p = PRECIOS.reparacion;
+    const cant = Math.max(1, parseInt(val("r_cant"))||1);
+    const prob = val("r_prob"), tipo = val("r_tipo");
+    total = p.base * cant * p.problema[prob] * p.tipo[tipo];
+    detalle = [["Problema", prob],["Equipos afectados", cant],["Tipo", tipo]];
+
+  } else if(servicioSel === "instalacion"){
+    const p = PRECIOS.instalacion;
+    const tipo = val("i_tipo"), cap = val("i_cap"), mat = val("i_mat"),
+          dist = val("i_dist"), acceso = val("i_acceso"), comprado = val("i_comprado");
+    total = p.base * p.tipo[tipo] * p.capacidad[cap] * p.materiales[mat] * p.distancia[dist] * p.acceso[acceso];
+    detalle = [["Tipo", tipo],["Capacidad", $("i_cap").selectedOptions[0].text],
+               ["Equipo comprado", comprado],["Materiales adic.", mat],
+               ["Distancia", $("i_dist").selectedOptions[0].text],["Acceso difícil", acceso]];
+
+  } else if(servicioSel === "ductos"){
+    const p = PRECIOS.ductos;
+    const espacio = val("d_espacio"), area = val("d_area"), trabajo = val("d_trabajo"), prob = val("d_prob");
+    total = p.base * p.area[area] * p.trabajo[trabajo];
+    detalle = [["Espacio", espacio],["Área", $("d_area").selectedOptions[0].text],
+               ["Trabajo", trabajo],["Problema", prob]];
+
+  } else if(servicioSel === "contrato"){
+    const p = PRECIOS.contrato;
+    const cant = Math.max(1, parseInt(val("c_cant"))||1);
+    const frec = val("c_frec"), horario = val("c_horario"), emerg = val("c_emerg");
+    total = p.base * cant * p.frecuencia[frec] * p.emergencia[emerg];
+    detalle = [["Equipos", cant],["Frecuencia", frec],["Horario", horario],["Emergencias", emerg]];
+  }
+
+  // Factores generales
+  total = total * g.cliente[cliente] * g.urgencia[urgencia];
+
+  // Rango
+  const min = Math.round(total * PRECIOS.rangoMin / 5) * 5;  // redondeo a múltiplos de 5
+  const max = Math.round(total * PRECIOS.rangoMax / 5) * 5;
+  return { min, max, detalle, cliente, urgencia };
+}
+
+/* --- Validación de nombre y teléfono --- */
+function validar(){
+  let ok = true;
+  const nombre = val("g_nombre").trim();
+  const tel = val("g_tel").trim();
+
+  const setErr = (inputId, errId, malo) => {
+    $(inputId).classList.toggle("err", malo);
+    $(errId).classList.toggle("show", malo);
+    if(malo) ok = false;
+  };
+  setErr("g_nombre","err_nombre", nombre.length < 2);
+  // teléfono: al menos 7 dígitos
+  const digitos = tel.replace(/\D/g,"");
+  setErr("g_tel","err_tel", digitos.length < 7);
+  return ok;
+}
+
+/* --- Botón Calcular --- */
+$("btnCalc").addEventListener("click", () => {
+  if(!servicioSel){ alert("Selecciona primero un servicio."); return; }
+  if(!validar()) return;
+
+  const r = calcular();
+  ultimoResultado = r;
+
+  // Mostrar rango
+  $("rangoTxt").innerHTML = "$" + r.min.toLocaleString("en-US") + " – $" + r.max.toLocaleString("en-US") + " <small>USD</small>";
+
+  // Construir resumen
+  const ubic = val("g_ubic");
+  const clienteTxt = $("g_cliente").selectedOptions[0].text;
+  const urgTxt = $("g_urg").selectedOptions[0].text;
+  let filas = "";
+  filas += fila("Servicio", NOMBRE_SVC[servicioSel]);
+  filas += fila("Tipo de cliente", clienteTxt);
+  filas += fila("Ubicación", ubic);
+  filas += fila("Urgencia", urgTxt);
+  r.detalle.forEach(d => { filas += fila(d[0], d[1]); });
+  $("summary").innerHTML = filas;
+
+  $("result").classList.add("show");
+  $("result").scrollIntoView({behavior:"smooth", block:"start"});
+});
+
+function fila(k,v){ return "<li><span>"+k+"</span><span>"+v+"</span></li>"; }
+
+/* --- Botón Enviar por WhatsApp --- */
+$("btnWa").addEventListener("click", () => {
+  if(!ultimoResultado) return;
+  const r = ultimoResultado;
+  const nombre = val("g_nombre").trim();
+  const tel = val("g_tel").trim();
+  const correo = val("g_correo").trim();
+  const ubic = val("g_ubic");
+  const clienteTxt = $("g_cliente").selectedOptions[0].text;
+  const urgTxt = $("g_urg").selectedOptions[0].text;
+
+  // Variables específicas del servicio
+  let especificas = "";
+  r.detalle.forEach(d => { especificas += "• " + d[0] + ": " + d[1] + "\n"; });
+
+  // Mensaje prellenado
+  const msg =
+    "Hola RapidFrio, calculé un rango aproximado desde la página y quiero validar disponibilidad para una evaluación.\n\n" +
+    "👤 Nombre: " + nombre + "\n" +
+    "📞 Teléfono: " + tel + "\n" +
+    (correo ? "✉️ Correo: " + correo + "\n" : "") +
+    "\n🔧 Servicio: " + NOMBRE_SVC[servicioSel] + "\n" +
+    "🏠 Tipo de cliente: " + clienteTxt + "\n" +
+    "📍 Ubicación: " + ubic + "\n" +
+    "⏱️ Urgencia: " + urgTxt + "\n\n" +
+    "Detalles:\n" + especificas +
+    "\n💲 Rango estimado: $" + r.min.toLocaleString("en-US") + " – $" + r.max.toLocaleString("en-US") + " USD";
+
+  const url = "https://wa.me/" + WA_NUMERO + "?text=" + encodeURIComponent(msg);
+  window.open(url, "_blank");
+});
+
+/* ================================================================
+   FAQ — acordeón accesible
+   ================================================================ */
+document.querySelectorAll(".faq-q").forEach(q => {
+  q.addEventListener("click", () => {
+    const abierto = q.getAttribute("aria-expanded") === "true";
+    const ans = q.nextElementSibling;
+    q.setAttribute("aria-expanded", String(!abierto));
+    ans.style.maxHeight = abierto ? null : ans.scrollHeight + "px";
+  });
+});
+</script>
+</body>
+</html>
